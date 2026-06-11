@@ -1,0 +1,10 @@
+{
+  "slug": "note-sync",
+  "name": "Note Sync",
+  "version": "1.0.2",
+  "skillDir": "note-sync",
+  "homepage": "https://github.com/your-org/go-note-sync-mcp",
+  "repository": "https://github.com/your-org/go-note-sync-mcp",
+  "tags": ["notes", "markdown", "mcp", "pkm"],
+  "changelog": "Standard Agent Skills format; bundled launcher script targets mcp-server/note-sync-mcp.exe via NOTE_SYNC_REPO."
+}

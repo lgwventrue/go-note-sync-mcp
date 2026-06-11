@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "entries": {
+      "note-sync": {
+        "enabled": true,
+        "env": {
+          "NOTE_SYNC_REPO": "/mnt/e/github/go-note-sync-mcp"
+        }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "note-sync": {
+        "command": "/home/lg/.openclaw/skills/note-sync/scripts/note-sync-mcp.sh",
+        "args": []
+      }
+    }
+  }
+}

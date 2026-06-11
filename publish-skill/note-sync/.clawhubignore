@@ -1,0 +1,4 @@
+# binaries and runtime data (MCP exe built separately)
+*.exe
+*.dll
+notes/
